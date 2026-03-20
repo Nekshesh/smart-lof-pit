@@ -1,7 +1,7 @@
 from django.urls import path
+from .views import SmartLOFStatusView
 
-# We will define the view in the next step, but let's set the route now
 urlpatterns = [
-    # This will be: http://127.0.0.1:8000/api/v1/status/
-    # path('status/', SomeView.as_view(), name='lof-status'),
+    # Full URL: /api/v1/status/?city=Malaybalay
+    path('status/', SmartLOFStatusView.as_view(), name='lof-status'),
 ]
