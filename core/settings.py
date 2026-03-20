@@ -37,7 +37,27 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+
+    # Add these 3rd party apps (Requirement II & VI)
+    'rest_framework',
+    'drf_spectacular',
+    'corsheaders',
+
+    # Add your Team's App
+    'smart_api',
 ]
+
+# Swagger & DRF Configuration
+REST_FRAMEWORK = {
+    'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
+}
+
+SPECTACULAR_SETTINGS = {
+    'TITLE': 'Smart LOF Reactor API',
+    'DESCRIPTION': 'Integrated API for Roa, Acibron, Siglos, and Cordova PIT',
+    'VERSION': '1.0.0',
+    'SERVE_INCLUDE_SCHEMA': False,
+}
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
